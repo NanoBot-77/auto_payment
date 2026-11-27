@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3311"/>
+      <stop offset="100%" stop-color="#B31500"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  
+  <!-- Card Base -->
+  <rect x="44" y="76" width="168" height="112" rx="20" fill="url(#card)" />
+  
+  <!-- Magnetic Stripe -->
+  <rect x="44" y="104" width="168" height="24" fill="#0f172a" />
+  
+  <!-- Chip -->
+  <rect x="68" y="144" width="28" height="20" rx="4" fill="#fbbf24" />
+  
+  <!-- Card Text Lines -->
+  <rect x="116" y="148" width="72" height="6" rx="3" fill="#cbd5e1" />
+  <rect x="116" y="160" width="48" height="6" rx="3" fill="#cbd5e1" />
+</svg>
